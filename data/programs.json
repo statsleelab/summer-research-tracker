@@ -1,0 +1,395 @@
+{
+  "meta": {
+    "cycle": "Summer 2027",
+    "last_updated": "2026-12-02",
+    "disclaimer": "Program details change. Always verify current information on the official program website before applying."
+  },
+  "programs": [
+    {
+      "id": "fred-hutch-surp",
+      "institution": "Fred Hutchinson Cancer Center",
+      "program": "Summer Undergraduate Research Program (SURP)",
+      "location": "Seattle, WA",
+      "areas": [
+        "Biomedical",
+        "Cancer",
+        "Public Health",
+        "Computational"
+      ],
+      "deadline": "2027-01-08",
+      "deadline_note": "Midnight PST",
+      "program_dates": "Jun 21–Aug 20, 2027",
+      "stipend": "$7,304",
+      "housing": "Student-paid; scholarships may be available",
+      "travel": "Up to $450",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://www.fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "broad-bsrp",
+      "institution": "Broad Institute",
+      "program": "Broad Summer Research Program (BSRP)",
+      "location": "Cambridge, MA",
+      "areas": [
+        "Genomics",
+        "Biomedical",
+        "Computational Biology"
+      ],
+      "deadline": "2027-01-10",
+      "deadline_note": "11:59 PM ET",
+      "program_dates": "Jun 7–Aug 6, 2027",
+      "stipend": "$5,400",
+      "housing": "Paid housing",
+      "travel": "Domestic travel covered",
+      "citizenship": "Legally authorized to work in the U.S.",
+      "status": "Open",
+      "url": "https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "cshl-urp",
+      "institution": "Cold Spring Harbor Laboratory",
+      "program": "Undergraduate Research Program (URP)",
+      "location": "Cold Spring Harbor, NY",
+      "areas": [
+        "Genetics",
+        "Genomics",
+        "Neuroscience",
+        "Quantitative Biology"
+      ],
+      "deadline": "2027-01-15",
+      "deadline_note": "11:59 PM PST",
+      "program_dates": "Jun 7–Aug 7, 2027",
+      "stipend": "$7,000",
+      "housing": "Room and board included",
+      "travel": "",
+      "citizenship": "International eligibility available under program rules",
+      "status": "Open",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "msk-qsure",
+      "institution": "Memorial Sloan Kettering Cancer Center",
+      "program": "Quantitative Sciences Undergraduate Research Experience (QSURE)",
+      "location": "New York, NY",
+      "areas": [
+        "Biostatistics",
+        "Epidemiology",
+        "Computational Oncology",
+        "Data Science"
+      ],
+      "deadline": "2027-01-19",
+      "deadline_note": "8:00 AM ET",
+      "program_dates": "Jun 1–Aug 6, 2027",
+      "stipend": "$6,375",
+      "housing": "",
+      "travel": "",
+      "citizenship": "",
+      "status": "Open",
+      "url": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "jax-ssp",
+      "institution": "The Jackson Laboratory",
+      "program": "Summer Student Program (JAX SSP)",
+      "location": "Bar Harbor, ME / Farmington, CT",
+      "areas": [
+        "Genetics",
+        "Genomics",
+        "Bioinformatics",
+        "Biomedical"
+      ],
+      "deadline": "2027-01-25",
+      "deadline_note": "5:00 PM ET",
+      "program_dates": "Bar Harbor: Jun 5–Aug 13; Farmington: May 31–Aug 8",
+      "stipend": "$7,500",
+      "housing": "Room and board included at Bar Harbor",
+      "travel": "Travel included",
+      "citizenship": "",
+      "status": "Open",
+      "url": "https://www.jax.org/education-and-learning/high-school-students-and-undergraduates/learn-earn-and-explore",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "nih-sip",
+      "institution": "National Institutes of Health",
+      "program": "Summer Internship Program (SIP)",
+      "location": "Multiple NIH campuses",
+      "areas": [
+        "Biomedical",
+        "Bioinformatics",
+        "Epidemiology",
+        "Computational"
+      ],
+      "deadline": "2027-01-26",
+      "deadline_note": "12:00 noon ET",
+      "program_dates": "Internship must fall May 10–Aug 31, 2027",
+      "stipend": "Paid internship",
+      "housing": "",
+      "travel": "",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://www.training.nih.gov/research-training/pb/sip/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "umn-lssurp",
+      "institution": "University of Minnesota",
+      "program": "Life Sciences Summer Undergraduate Research Program (LSSURP)",
+      "location": "Minneapolis/St. Paul, MN",
+      "areas": [
+        "Life Sciences",
+        "Biomedical",
+        "Cancer",
+        "Neuroscience"
+      ],
+      "deadline": "2027-02-01",
+      "deadline_note": "Midnight CT",
+      "program_dates": "Jun 5–Aug 14, 2027",
+      "stipend": "Stipend provided",
+      "housing": "Support provided by participating programs",
+      "travel": "Support varies by program",
+      "citizenship": "",
+      "status": "Open",
+      "url": "https://med.umn.edu/gps/undergraduate-research/life-sciences-summer",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "rockefeller-surf",
+      "institution": "Rockefeller University",
+      "program": "Chemers Neustein Summer Undergraduate Research Fellowship (SURF)",
+      "location": "New York, NY",
+      "areas": [
+        "Life Sciences",
+        "Physical Sciences"
+      ],
+      "deadline": "2027-02-01",
+      "deadline_note": "",
+      "program_dates": "Jun 7–Aug 13, 2027",
+      "stipend": "$6,500",
+      "housing": "Free housing for students who cannot commute",
+      "travel": "",
+      "citizenship": "International students eligible",
+      "status": "Open",
+      "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "amgen-us",
+      "institution": "Amgen Scholars",
+      "program": "U.S. Program — 14 host institutions",
+      "location": "Multiple U.S. institutions",
+      "areas": [
+        "Biomedical",
+        "Biological Sciences"
+      ],
+      "deadline": "2027-02-01",
+      "deadline_note": "Common U.S. deadline",
+      "program_dates": "Varies by host institution",
+      "stipend": "Varies by host",
+      "housing": "Varies by host",
+      "travel": "Varies by host",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://amgenscholars.com/us-program/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "utc-icompbio",
+      "institution": "University of Tennessee at Chattanooga",
+      "program": "iCompBio REU",
+      "location": "Chattanooga, TN",
+      "areas": [
+        "Computational Biology",
+        "Bioinformatics",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization"
+      ],
+      "deadline": "2027-02-15",
+      "deadline_note": "Review begins Feb 15",
+      "program_dates": "Tentative: May 18–Jul 26, 2027",
+      "stipend": "$7,000",
+      "housing": "Housing included",
+      "travel": "Up to $500",
+      "citizenship": "",
+      "status": "Open",
+      "url": "https://www.utc.edu/engineering-and-computer-science/programs/undergraduate-programs/computer-science-and-engineering/research/icompbio-reu",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "uga-id-reu",
+      "institution": "University of Georgia",
+      "program": "Population Biology of Infectious Diseases REU",
+      "location": "Athens, GA",
+      "areas": [
+        "Statistics",
+        "Mathematics",
+        "Computer Science",
+        "Ecology",
+        "Infectious Disease"
+      ],
+      "deadline": "",
+      "deadline_note": "Typically the third Monday in February",
+      "program_dates": "About 10 weeks, late May–late July",
+      "stipend": "$5,175",
+      "housing": "University housing included",
+      "travel": "Up to $500",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "2027 announced; projects expected Jan 2027",
+      "url": "https://reu.ecology.uga.edu/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "purdue-pure-pd",
+      "institution": "Purdue University",
+      "program": "PURE-PD REU",
+      "location": "West Lafayette, IN",
+      "areas": [
+        "Plant Biology",
+        "Data Science"
+      ],
+      "deadline": "2027-02-28",
+      "deadline_note": "11:59 PM ET",
+      "program_dates": "May 23–Jul 31, 2027",
+      "stipend": "",
+      "housing": "",
+      "travel": "",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://ag.purdue.edu/cpb/intern-applications.html",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "umass-chan-surp",
+      "institution": "UMass Chan Medical School",
+      "program": "Summer Undergraduate Research Program",
+      "location": "Worcester, MA",
+      "areas": [
+        "Biomedical"
+      ],
+      "deadline": "2027-03-01",
+      "deadline_note": "",
+      "program_dates": "May 30–Aug 6, 2027",
+      "stipend": "$6,000",
+      "housing": "Covered",
+      "travel": "Covered",
+      "citizenship": "",
+      "status": "Open",
+      "url": "https://www.umassmed.edu/gsbs/outreach-programs/summer-undergraduate-research-program/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "columbia-sibds",
+      "institution": "Columbia University",
+      "program": "Summer Institute for Training in Biostatistics and Data Science (SIBDS)",
+      "location": "New York, NY",
+      "areas": [
+        "Biostatistics",
+        "Data Science",
+        "Public Health"
+      ],
+      "deadline": "2027-03-12",
+      "deadline_note": "",
+      "program_dates": "Jun 1–Jul 16, 2027",
+      "stipend": "",
+      "housing": "",
+      "travel": "",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://www.publichealth.columbia.edu/academics/non-degree-special-programs/professional-non-degree-programs/summer-institute-training-biostatistics-data-science-columbia/apply",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "bu-sibs",
+      "institution": "Boston University",
+      "program": "Summer Institute in Biostatistics and Data Science (SIBS)",
+      "location": "Boston, MA",
+      "areas": [
+        "Biostatistics",
+        "Data Science",
+        "Epidemiology",
+        "Statistical Genetics"
+      ],
+      "deadline": "",
+      "deadline_note": "Rolling review; applications before March receive higher priority",
+      "program_dates": "In residence Jun 7–Jul 9; remote research through mid-Aug 2027",
+      "stipend": "Stipend provided",
+      "housing": "Room and board covered",
+      "travel": "Travel covered",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "Open",
+      "url": "https://www.bu.edu/sph/departments/biostatistics/summer-institute-for-training-in-biostatistics/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "harvard-biostat",
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "program": "Summer Program in Biostatistics & Computational Biology",
+      "location": "Boston, MA",
+      "areas": [
+        "Biostatistics",
+        "Computational Biology",
+        "Epidemiology"
+      ],
+      "deadline": "",
+      "deadline_note": "2027 details not yet posted",
+      "program_dates": "Six weeks",
+      "stipend": "Living stipend historically provided",
+      "housing": "",
+      "travel": "Boston travel support historically provided",
+      "citizenship": "",
+      "status": "Awaiting 2027 update",
+      "url": "https://hsph.harvard.edu/fellowship-special-program/biostatistics-computational-biology-summer-program/",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "smu-ds-reu",
+      "institution": "Southern Methodist University",
+      "program": "Advancing Data Science in the Public Interest REU",
+      "location": "Dallas, TX",
+      "areas": [
+        "Statistics",
+        "Data Science",
+        "Computer Science",
+        "Social Science"
+      ],
+      "deadline": "",
+      "deadline_note": "2027 application details forthcoming",
+      "program_dates": "",
+      "stipend": "$5,600",
+      "housing": "Room and board included",
+      "travel": "",
+      "citizenship": "U.S. citizen or permanent resident",
+      "status": "2027 announced; application details forthcoming",
+      "url": "https://www.smu.edu/provost/saes/academic-enrichment/engaged-learning/research/research-experiences-undergraduates/data-science-reu",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "id": "uwm-aimup",
+      "institution": "University of Wisconsin–Milwaukee",
+      "program": "AIM UP! REU",
+      "location": "Milwaukee, WI",
+      "areas": [
+        "Mathematics",
+        "Biostatistics",
+        "Data Science",
+        "AI"
+      ],
+      "deadline": "",
+      "deadline_note": "2027 application details forthcoming",
+      "program_dates": "Eight weeks",
+      "stipend": "",
+      "housing": "",
+      "travel": "",
+      "citizenship": "",
+      "status": "2027 announced; application details forthcoming",
+      "url": "https://sites.uwm.edu/reu/about/",
+      "last_verified": "2026-12-02"
+    }
+  ]
+}
