@@ -1,0 +1,45 @@
+name: Check official program pages
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 14 1 10 *"
+    - cron: "17 15 2 1 *"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Check official pages
+        run: python scripts/check_updates.py
+      - name: Detect changes
+        id: diff
+        run: |
+          if git diff --quiet -- monitor/; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Create review pull request
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="automation/source-refresh-$(date -u +%Y%m%d-%H%M%S)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add monitor/
+          git commit -m "chore: refresh official source fingerprints"
+          git push origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Review summer research source updates" \
+            --body-file monitor/latest_report.md
