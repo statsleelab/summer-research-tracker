@@ -66,7 +66,7 @@ function render(){
   $("#empty").hidden=rows.length>0;
   $("#program-count").textContent=rows.length+" of "+state.programs.length+" programs";
 }
-fetch("./data/programs.json")
+fetch("./data/programs.json?v=20261204-2",{cache:"no-store"})
   .then(r=>{if(!r.ok) throw new Error("Could not load program data"); return r.json()})
   .then(data=>{
     state.programs=data.programs||[];
