@@ -1,4 +1,4 @@
-const state={programs:[],query:"",area:"",deadline:"",sort:"deadline"};
+const state={programs:[],query:"",audience:"",area:"",deadline:"",sort:"deadline"};
 const $=s=>document.querySelector(s);
 const clean=s=>(s||"").toLowerCase();
 const fmtDate=s=>{
@@ -30,13 +30,16 @@ function card(p){
   head.append(inst,h); top.append(head,badge);
   const details=node("div","details");
   details.append(
+    detail("Audience",p.audience||"Undergraduate"),
+    detail("Degree level",(p.degree_levels||[]).join(", ")),
     detail("Deadline",fmtDate(p.deadline)+(p.deadline_note?" · "+p.deadline_note:"")),
     detail("Location",p.location),
     detail("Program dates",p.program_dates),
     detail("Stipend",p.stipend),
     detail("Housing",p.housing),
     detail("Travel",p.travel),
-    detail("Eligibility",p.citizenship),
+    detail("Eligibility",p.eligibility||p.citizenship),
+    detail("Access",p.access||"External applicants"),
     detail("Status",p.status)
   );
   const areas=node("div","areas");
@@ -46,11 +49,12 @@ function card(p){
 }
 function render(){
   let rows=state.programs.filter(p=>{
-    const hay=clean([p.institution,p.program,p.location,...(p.areas||[])].join(" "));
+    const hay=clean([p.institution,p.program,p.location,p.audience,p.access,...(p.degree_levels||[]),...(p.areas||[])].join(" "));
     const q=!state.query||hay.includes(clean(state.query));
+    const u=!state.audience||p.audience===state.audience;
     const a=!state.area||(p.areas||[]).includes(state.area);
     const d=!state.deadline||(state.deadline==="dated"?!!p.deadline:!p.deadline);
-    return q&&a&&d;
+    return q&&u&&a&&d;
   });
   rows.sort((a,b)=>{
     if(state.sort==="institution") return a.institution.localeCompare(b.institution);
@@ -68,12 +72,15 @@ fetch("./data/programs.json")
     state.programs=data.programs||[];
     $("#cycle").textContent=data.meta?.cycle||"";
     $("#updated").textContent=data.meta?.last_updated?"Last verified "+data.meta.last_updated:"";
+    const audiences=[...new Set(state.programs.map(p=>p.audience).filter(Boolean))].sort();
+    audiences.forEach(a=>{const o=document.createElement("option");o.value=o.textContent=a;$("#audience").append(o)});
     const areas=[...new Set(state.programs.flatMap(p=>p.areas||[]))].sort();
     areas.forEach(a=>{const o=document.createElement("option");o.value=o.textContent=a;$("#area").append(o)});
     render();
   })
   .catch(err=>{$("#program-count").textContent=err.message;console.error(err)});
 $("#search").addEventListener("input",e=>{state.query=e.target.value;render()});
+$("#audience").addEventListener("change",e=>{state.audience=e.target.value;render()});
 $("#area").addEventListener("change",e=>{state.area=e.target.value;render()});
 $("#deadline-filter").addEventListener("change",e=>{state.deadline=e.target.value;render()});
 $("#sort").addEventListener("change",e=>{state.sort=e.target.value;render()});
