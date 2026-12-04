@@ -1,6 +1,6 @@
 # Summer Research Tracker
 
-A lightweight, open tracker for U.S. undergraduate summer research opportunities in statistics, biostatistics, data science, bioinformatics, computational biology, genetics, and biomedical/life-science research.
+A lightweight, open tracker for U.S. undergraduate and graduate summer research and internship opportunities in statistics, biostatistics, data science, bioinformatics, computational biology, genetics, and biomedical/life-science research.
 
 **Current cycle:** Summer 2027  
 **Initial compilation:** December 2, 2026
@@ -33,7 +33,7 @@ monitor/                    Stored source fingerprints and change reports
 
 ## Update schedule
 
-The automated monitor is timed to the undergraduate summer-research application cycle rather than running every day:
+The automated monitor is timed to the summer research and internship application cycle rather than running every day:
 
 - **October 1** — major annual refresh
 - **January 2** — deadline/status re-check
@@ -48,7 +48,7 @@ A future version can add AI-assisted extraction for changed pages and discovery 
 
 ## Data fields
 
-Each entry may include institution, program name, location, research areas, deadline, program dates, funding, housing/travel support, eligibility, citizenship requirements, official URL, status, and last verified date.
+Each entry may include institution, program name, audience, degree level, location, research areas, deadline, program dates, funding, housing/travel support, eligibility, external-access status, citizenship requirements, official URL, status, and last verified date.
 
 ## Disclaimer
 
