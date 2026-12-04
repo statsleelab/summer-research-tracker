@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Search U.S. undergraduate summer research opportunities in statistics, biostatistics, data science, computational biology, genetics, and biomedical research.">
+  <meta name="description" content="Search U.S. undergraduate and graduate summer research and internship opportunities in statistics, biostatistics, data science, computational biology, genetics, and biomedical research.">
   <title>Summer Research Tracker</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <p class="eyebrow">StatsLeeLab · Undergraduate Research</p>
+      <p class="eyebrow">StatsLeeLab · Undergraduate & Graduate Opportunities</p>
       <h1>Summer Research Tracker</h1>
-      <p class="lede">A curated, regularly reviewed list of U.S. summer research opportunities for undergraduates in quantitative and biomedical fields.</p>
+      <p class="lede">A curated, regularly reviewed list of U.S. summer research and internship opportunities for undergraduate and graduate students in quantitative and biomedical fields.</p>
       <div class="meta" aria-live="polite">
         <span id="program-count">Loading programs…</span>
         <span id="cycle"></span>
@@ -26,6 +26,10 @@
       <label>
         <span>Search</span>
         <input id="search" type="search" placeholder="Institution, program, city, research area…">
+      </label>
+      <label>
+        <span>Audience</span>
+        <select id="audience"><option value="">All students</option></select>
       </label>
       <label>
         <span>Research area</span>
