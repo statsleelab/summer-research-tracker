@@ -933,6 +933,89 @@
       "audience": "Graduate",
       "access": "External applicants",
       "last_verified": "2026-12-08"
+    },
+    {
+      "id": "weill-cornell-biostatistics-summer",
+      "institution": "Weill Cornell Medicine",
+      "program": "Biostatistics Summer Internship",
+      "location": "New York, NY",
+      "areas": [
+        "Biostatistics",
+        "Statistics",
+        "Public Health",
+        "R"
+      ],
+      "deadline": "2027-02-19",
+      "deadline_note": "Not rolling",
+      "program_dates": "Jun 7–Jul 23, 2027",
+      "stipend": "$5,000",
+      "housing": "Dorm-style housing provided",
+      "travel": "",
+      "citizenship": "U.S. citizens, permanent residents, and international students studying at U.S. institutions",
+      "eligibility": "Undergraduate students, including community college students; Dec 2026 or spring 2027 graduates also eligible. Team project using real health data, R training and poster presentation.",
+      "status": "Open",
+      "url": "https://phs.weill.cornell.edu/research-collaboration/divisions-institutes/biostatistics/biostatistics-summer-internship",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "yale-big-data-summer-immersion",
+      "institution": "Yale University",
+      "program": "Big Data Summer Immersion at Yale (BDSY)",
+      "location": "New Haven, CT + virtual start",
+      "areas": [
+        "Data Science",
+        "Statistics",
+        "Biostatistics",
+        "Public Health"
+      ],
+      "deadline": "2027-03-12",
+      "deadline_note": "International applicants: Jan 15, 2027; applications open Dec 15, 2026",
+      "program_dates": "Virtual from Jun 14; campus Jun 27–Jul 24, 2027 per official dates page",
+      "stipend": "Stipend provided; see funding-track details",
+      "housing": "On-campus housing; check funding track",
+      "travel": "",
+      "citizenship": "NIH-supported slots are for U.S. citizens and permanent residents; limited scholarships for international students",
+      "eligibility": "Undergraduates interested in quantitative health research; rising juniors and seniors prioritized. Graduating seniors may apply.",
+      "status": "Opens Dec 15, 2026",
+      "url": "https://www.bdsy.org/2027",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "kennedy-krieger-mchc-rise-up",
+      "institution": "Kennedy Krieger Institute and partner sites",
+      "program": "Maternal Child Health Careers / RISE-UP",
+      "location": "Multiple U.S. sites; orientation in Baltimore, MD",
+      "areas": [
+        "Public Health",
+        "Maternal and Child Health",
+        "Community-Based Research"
+      ],
+      "deadline": "2027-01-31",
+      "deadline_note": "See official application",
+      "program_dates": "May 31–Jul 31, 2027 overall; site dates vary",
+      "stipend": "$5,400 at most sites; $4,900 at UC Davis",
+      "housing": "Varies by site",
+      "travel": "See official site details",
+      "citizenship": "U.S. citizen, U.S. national, or permanent resident",
+      "eligibility": "Rising undergraduate junior or senior, or bachelor's recipient within 12 months of orientation; GPA ≥ 2.7. Research, clinical and community experiences; quantitative fit depends on placement.",
+      "status": "Open; subject to federal funding",
+      "url": "https://www.kennedykrieger.org/training/programs/center-for-excellence-in-public-health-leadership/mchc-rise-up",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
     }
   ]
 }
