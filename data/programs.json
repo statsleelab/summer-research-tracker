@@ -765,6 +765,88 @@
       "status": "Open",
       "url": "https://www.cincinnatichildrens.org/education/research/surf/program",
       "last_verified": "2026-12-08"
+    },
+    {
+      "id": "seattle-childrens-summer-scholars",
+      "institution": "Seattle Children's Research Institute",
+      "program": "Summer Scholars Program (SSSP)",
+      "location": "Seattle, WA",
+      "areas": [
+        "Biomedical Research",
+        "Clinical Research",
+        "Public Health"
+      ],
+      "deadline": "2027-01-04",
+      "deadline_note": "5:00 PM PT (8:00 PM ET); recommendation letters due Jan 19, 5:00 PM PT",
+      "program_dates": "Nine weeks, summer 2027",
+      "stipend": "$7,100 plus $400 food stipend",
+      "housing": "",
+      "travel": "Transportation assistance",
+      "citizenship": "SSN or ITIN required; see official eligibility",
+      "eligibility": "Age 18+ by start; enrolled or entering an undergraduate college in good standing; not graduating by start. First-time researchers prioritized. Quantitative fit depends on mentor project.",
+      "status": "Open",
+      "url": "https://www.seattlechildrens.org/research/centers-programs/science-education-department/summer-scholars-program/",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "upmc-childrens-pittsburgh-srip",
+      "institution": "UPMC Children's Hospital of Pittsburgh",
+      "program": "Summer Research Internship Program (SRIP)",
+      "location": "Pittsburgh, PA",
+      "areas": [
+        "Biomedical Research",
+        "Data Analysis",
+        "Pediatrics"
+      ],
+      "deadline": "2027-01-11",
+      "deadline_note": "11:59 PM local time",
+      "program_dates": "Jun 1–Jul 30, 2027",
+      "stipend": "$15/hour, 40 hours/week",
+      "housing": "Provided for participants who need it",
+      "travel": "",
+      "citizenship": "Proof of U.S. citizenship or legal status required; see official criteria",
+      "eligibility": "Enrolled undergraduates; minimum GPA 3.5; required clearances. Assigned projects may involve experimental design, data analysis and statistical testing. No recommendation letters.",
+      "status": "Open",
+      "url": "https://www.chp.edu/research/about/training-program",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "chop-injury-science-reu",
+      "institution": "Children's Hospital of Philadelphia",
+      "program": "Injury Science Research Experiences for Undergraduates (REU)",
+      "location": "Philadelphia, PA",
+      "areas": [
+        "Statistics",
+        "Population Science",
+        "Public Health",
+        "Injury Science"
+      ],
+      "deadline": "2027-01-13",
+      "deadline_note": "Applications open Dec 14, 2026",
+      "program_dates": "Jun 7–Aug 13, 2027",
+      "stipend": "$7,000",
+      "housing": "Free housing for in-person projects",
+      "travel": "",
+      "citizenship": "U.S. citizen or permanent resident",
+      "eligibility": "Minimum GPA 3.0; at least one year of college by Jun 7, 2027; expected graduation after Aug 13, 2027. Statistics explicitly listed; two recommendation letters.",
+      "status": "Opens Dec 14, 2026",
+      "url": "https://injury.research.chop.edu/training-opportunities/research-experiences-undergraduates",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
     }
   ]
 }
