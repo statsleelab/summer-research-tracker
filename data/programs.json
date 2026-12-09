@@ -847,6 +847,92 @@
       ],
       "access": "External applicants",
       "last_verified": "2026-12-08"
+    },
+    {
+      "id": "astrazeneca-statistics-summer-intern",
+      "institution": "AstraZeneca",
+      "program": "Statistics Summer Intern — Clinical Trial Design",
+      "location": "Gaithersburg, MD (hybrid)",
+      "degree_levels": [
+        "Master's",
+        "Doctoral"
+      ],
+      "areas": [
+        "Statistics",
+        "Biostatistics",
+        "Clinical Trials",
+        "R"
+      ],
+      "deadline": "2027-01-14",
+      "deadline_note": "Employer-posted closing date",
+      "program_dates": "May 24–Aug 13, 2027",
+      "stipend": "$41.50–$48/hour",
+      "housing": "",
+      "travel": "Relocation assistance may be available for nonlocal candidates",
+      "citizenship": "U.S. work authorization required at application",
+      "eligibility": "Current master's or doctoral student in Statistics, Biostatistics or a related field; R proficiency required; onsite three days per week.",
+      "status": "Open",
+      "url": "https://careers.astrazeneca.com/job/gaithersburg/statistics-summer-intern/7684/103397341536",
+      "audience": "Graduate",
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "pfizer-statistics-summer-internship",
+      "institution": "Pfizer (through AtriumWorks)",
+      "program": "Statistics Summer Internship",
+      "location": "Multiple U.S. sites (onsite)",
+      "degree_levels": [
+        "Master's",
+        "Doctoral"
+      ],
+      "areas": [
+        "Statistics",
+        "Biostatistics",
+        "Biomedical Data",
+        "Pharmaceutical Research"
+      ],
+      "deadline": "2027-01-31",
+      "deadline_note": "Rolling review; apply early",
+      "program_dates": "Summer 2027",
+      "stipend": "See official posting",
+      "housing": "Self-arranged",
+      "travel": "No relocation assistance",
+      "citizenship": "U.S. work authorization required for summer 2027",
+      "eligibility": "Full-time graduate student at time of internship, in Statistics, Biostatistics or a related field; at least one year of graduate study completed by June 2027; age 18+.",
+      "status": "Open / rolling review",
+      "url": "https://pfizerstatistics-internprogram-atriumworks.icims.com/jobs/intro?in_iframe=1",
+      "audience": "Graduate",
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "vertex-biostatistics-summer-internship",
+      "institution": "Vertex Pharmaceuticals",
+      "program": "Summer Internship — Biostatistics (PhD only)",
+      "location": "See official posting",
+      "degree_levels": [
+        "Doctoral"
+      ],
+      "areas": [
+        "Biostatistics",
+        "Statistics",
+        "Clinical Trials",
+        "Bayesian Methods"
+      ],
+      "deadline": "2027-01-15",
+      "deadline_note": "Rolling review; posting may close early",
+      "program_dates": "Summer 2027",
+      "stipend": "See official posting",
+      "housing": "",
+      "travel": "",
+      "citizenship": "See official posting",
+      "eligibility": "PhD-only; current quantitative doctoral student with two or more years of graduate study completed; must resume doctoral studies after the internship.",
+      "status": "Open / rolling review",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Summer-2027-Internship--Biostatistics_REQ-30725-1",
+      "audience": "Graduate",
+      "access": "External applicants",
+      "last_verified": "2026-12-08"
     }
   ]
 }
