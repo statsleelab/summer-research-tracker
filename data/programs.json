@@ -1,7 +1,7 @@
 {
   "meta": {
     "cycle": "Summer 2027",
-    "last_updated": "2026-12-04",
+    "last_updated": "2026-12-08",
     "disclaimer": "Program details change. Always verify current information on the official program website before applying."
   },
   "programs": [
@@ -708,6 +708,36 @@
       "status": "Open",
       "url": "https://dceg.cancer.gov/fellowship-training/summer-internships",
       "last_verified": "2026-12-04"
+    },
+    {
+      "id": "uchicago-dsi-summer-lab",
+      "institution": "University of Chicago",
+      "program": "Data Science Institute Summer Lab",
+      "location": "Chicago, IL",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "areas": [
+        "Data Science",
+        "Computer Science",
+        "Machine Learning",
+        "Social Science",
+        "Public Policy",
+        "Biomedicine"
+      ],
+      "deadline": "2027-01-11",
+      "deadline_note": "11:59 PM CT (Jan 12, 12:59 AM ET)",
+      "program_dates": "Jun 14–Aug 6, 2027",
+      "stipend": "$5,600",
+      "housing": "Optional UChicago dormitory housing available free of charge for college-aged students",
+      "travel": "Additional $1,800 travel and food stipend only for eligible participants selected for NSF REU-funded projects",
+      "citizenship": "International students may apply with documentation of U.S. work authorization; NSF REU funding has separate U.S. citizenship or permanent residency rules",
+      "eligibility": "Must be enrolled in college in Fall 2027; graduating college seniors are not eligible. No prior research experience required.",
+      "status": "Open",
+      "url": "https://datascience.uchicago.edu/education/summerlab/program-details/",
+      "last_verified": "2026-12-08"
     }
   ]
 }
