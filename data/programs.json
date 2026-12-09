@@ -738,6 +738,33 @@
       "status": "Open",
       "url": "https://datascience.uchicago.edu/education/summerlab/program-details/",
       "last_verified": "2026-12-08"
+    },
+    {
+      "id": "cincinnati-childrens-surf",
+      "institution": "Cincinnati Children's Hospital Medical Center",
+      "program": "Summer Undergraduate Research Fellowship (SURF)",
+      "location": "Cincinnati, OH",
+      "audience": "Undergraduate",
+      "degree_levels": [
+        "Undergraduate"
+      ],
+      "access": "External applicants",
+      "areas": [
+        "Biomedical Research",
+        "Pediatrics",
+        "Life Sciences"
+      ],
+      "deadline": "2027-02-01",
+      "deadline_note": "5:00 PM ET",
+      "program_dates": "May 25 or May 27–Jul 30, 2027",
+      "stipend": "$13/hour, 40 hours/week",
+      "housing": "Self-arranged; commuting allowed",
+      "travel": "",
+      "citizenship": "U.S. citizens or permanent residents; some international students living and studying at a Cincinnati-area university or college may qualify",
+      "eligibility": "Enrolled as an undergraduate in Fall 2027; GPA ≥ 3.0. List up to three faculty of interest on the application; follow the 2027 no-contact rule before and during the initial selection.",
+      "status": "Open",
+      "url": "https://www.cincinnatichildrens.org/education/research/surf/program",
+      "last_verified": "2026-12-08"
     }
   ]
 }
