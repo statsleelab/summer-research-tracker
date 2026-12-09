@@ -1,7 +1,7 @@
 {
   "meta": {
     "cycle": "Summer 2027",
-    "last_updated": "2026-12-08",
+    "last_updated": "2026-12-09",
     "disclaimer": "Program details change. Always verify current information on the official program website before applying."
   },
   "programs": [
@@ -17,7 +17,7 @@
         "Computational"
       ],
       "deadline": "2027-01-08",
-      "deadline_note": "Midnight PST",
+      "deadline_note": "Midnight PST; reference letters due Jan 15, midnight PST",
       "program_dates": "Jun 21–Aug 20, 2027",
       "stipend": "$7,304",
       "housing": "Student-paid; scholarships may be available",
@@ -25,13 +25,14 @@
       "citizenship": "U.S. citizen or permanent resident",
       "status": "Open",
       "url": "https://www.fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "broad-bsrp",
@@ -44,7 +45,7 @@
         "Computational Biology"
       ],
       "deadline": "2027-01-10",
-      "deadline_note": "11:59 PM ET",
+      "deadline_note": "11:59 PM ET; reference letters due Jan 11 at 11:59 PM ET",
       "program_dates": "Jun 7–Aug 6, 2027",
       "stipend": "$5,400",
       "housing": "Paid housing",
@@ -52,13 +53,14 @@
       "citizenship": "Legally authorized to work in the U.S.",
       "status": "Open",
       "url": "https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "Legally authorized to work in the U.S."
+      "eligibility": "Legally authorized to work in the U.S.",
+      "recruitment_state": "open"
     },
     {
       "id": "cshl-urp",
@@ -80,13 +82,14 @@
       "citizenship": "International eligibility available under program rules",
       "status": "Open",
       "url": "https://www.cshl.edu/education/undergraduate-research-program/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "International eligibility available under program rules"
+      "eligibility": "International eligibility available under program rules",
+      "recruitment_state": "open"
     },
     {
       "id": "msk-qsure",
@@ -100,7 +103,7 @@
         "Data Science"
       ],
       "deadline": "2027-01-19",
-      "deadline_note": "8:00 AM ET",
+      "deadline_note": "8:00 AM ET; completed applications by Jan 4 are reviewed first",
       "program_dates": "Jun 1–Aug 6, 2027",
       "stipend": "$6,375",
       "housing": "",
@@ -108,13 +111,14 @@
       "citizenship": "",
       "status": "Open",
       "url": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/quantitative-sciences-summer-undergraduate-research-experience-qsure",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "open"
     },
     {
       "id": "jax-ssp",
@@ -136,13 +140,14 @@
       "citizenship": "",
       "status": "Open",
       "url": "https://www.jax.org/education-and-learning/high-school-students-and-undergraduates/learn-earn-and-explore",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "open"
     },
     {
       "id": "nih-sip",
@@ -164,13 +169,14 @@
       "citizenship": "U.S. citizen or permanent resident",
       "status": "Open",
       "url": "https://www.training.nih.gov/research-training/pb/sip/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "umn-lssurp",
@@ -192,13 +198,14 @@
       "citizenship": "",
       "status": "Open",
       "url": "https://med.umn.edu/gps/undergraduate-research/life-sciences-summer",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "open"
     },
     {
       "id": "rockefeller-surf",
@@ -218,13 +225,14 @@
       "citizenship": "International students eligible",
       "status": "Open",
       "url": "https://www.rockefeller.edu/education-and-training/surf/application-information/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "International students eligible"
+      "eligibility": "International students eligible",
+      "recruitment_state": "open"
     },
     {
       "id": "amgen-us",
@@ -236,21 +244,22 @@
         "Biological Sciences"
       ],
       "deadline": "2027-02-01",
-      "deadline_note": "Common U.S. deadline",
+      "deadline_note": "Common U.S. deadline; always confirm with the host institution",
       "program_dates": "Varies by host institution",
       "stipend": "Varies by host",
       "housing": "Varies by host",
       "travel": "Varies by host",
       "citizenship": "U.S. citizen or permanent resident",
-      "status": "Open",
+      "status": "Open — check each host’s application",
       "url": "https://amgenscholars.com/us-program/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "utc-icompbio",
@@ -265,7 +274,7 @@
         "Data Visualization"
       ],
       "deadline": "2027-02-15",
-      "deadline_note": "Review begins Feb 15",
+      "deadline_note": "Application review begins Feb 15; not listed as a hard cutoff",
       "program_dates": "Tentative: May 18–Jul 26, 2027",
       "stipend": "$7,000",
       "housing": "Housing included",
@@ -273,13 +282,15 @@
       "citizenship": "",
       "status": "Open",
       "url": "https://www.utc.edu/engineering-and-computer-science/programs/undergraduate-programs/computer-science-and-engineering/research/icompbio-reu",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "open",
+      "deadline_type": "priority"
     },
     {
       "id": "uga-id-reu",
@@ -294,21 +305,22 @@
         "Infectious Disease"
       ],
       "deadline": "",
-      "deadline_note": "Typically the third Monday in February",
-      "program_dates": "About 10 weeks, late May–late July",
+      "deadline_note": "2027 deadline not announced; project listings expected in January",
+      "program_dates": "2027 cycle announced; see official program details",
       "stipend": "$5,175",
       "housing": "University housing included",
       "travel": "Up to $500",
       "citizenship": "U.S. citizen or permanent resident",
-      "status": "2027 announced; projects expected Jan 2027",
-      "url": "https://reu.ecology.uga.edu/",
-      "last_verified": "2026-12-02",
+      "status": "Not yet open for summer 2027",
+      "url": "https://reu.ecology.uga.edu/?page_id=11",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "not_yet_open"
     },
     {
       "id": "purdue-pure-pd",
@@ -328,13 +340,14 @@
       "citizenship": "U.S. citizen or permanent resident",
       "status": "Open",
       "url": "https://ag.purdue.edu/cpb/intern-applications.html",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "umass-chan-surp",
@@ -353,13 +366,14 @@
       "citizenship": "",
       "status": "Open",
       "url": "https://www.umassmed.edu/gsbs/outreach-programs/summer-undergraduate-research-program/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "open"
     },
     {
       "id": "columbia-sibds",
@@ -380,13 +394,14 @@
       "citizenship": "U.S. citizen or permanent resident",
       "status": "Open",
       "url": "https://www.publichealth.columbia.edu/academics/non-degree-special-programs/professional-non-degree-programs/summer-institute-training-biostatistics-data-science-columbia/apply",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "bu-sibs",
@@ -408,13 +423,14 @@
       "citizenship": "U.S. citizen or permanent resident",
       "status": "Open",
       "url": "https://www.bu.edu/sph/departments/biostatistics/summer-institute-for-training-in-biostatistics/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "harvard-biostat",
@@ -427,21 +443,22 @@
         "Epidemiology"
       ],
       "deadline": "",
-      "deadline_note": "2027 details not yet posted",
-      "program_dates": "Six weeks",
-      "stipend": "Living stipend historically provided",
+      "deadline_note": "Check the official page in October 2027 for 2028 updates",
+      "program_dates": "Not running in summer 2027",
+      "stipend": "",
       "housing": "",
-      "travel": "Boston travel support historically provided",
+      "travel": "",
       "citizenship": "",
-      "status": "Awaiting 2027 update",
+      "status": "Not offered in 2027",
       "url": "https://hsph.harvard.edu/fellowship-special-program/biostatistics-computational-biology-summer-program/",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "",
+      "recruitment_state": "not_offered"
     },
     {
       "id": "smu-ds-reu",
@@ -455,21 +472,22 @@
         "Social Science"
       ],
       "deadline": "",
-      "deadline_note": "2027 application details forthcoming",
+      "deadline_note": "Check the linked NSF ETAP application for the deadline",
       "program_dates": "",
       "stipend": "$5,600",
       "housing": "Room and board included",
       "travel": "",
       "citizenship": "U.S. citizen or permanent resident",
-      "status": "2027 announced; application details forthcoming",
+      "status": "Open — apply via NSF ETAP",
       "url": "https://www.smu.edu/provost/saes/academic-enrichment/engaged-learning/research/research-experiences-undergraduates/data-science-reu",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": "U.S. citizen or permanent resident"
+      "eligibility": "U.S. citizen or permanent resident",
+      "recruitment_state": "open"
     },
     {
       "id": "uwm-aimup",
@@ -482,22 +500,24 @@
         "Data Science",
         "AI"
       ],
-      "deadline": "",
-      "deadline_note": "2027 application details forthcoming",
+      "deadline": "2027-02-15",
+      "deadline_note": "Later-career priority Feb 15; early-career priority Mar 16",
       "program_dates": "Eight weeks",
       "stipend": "",
       "housing": "",
       "travel": "",
       "citizenship": "",
-      "status": "2027 announced; application details forthcoming",
-      "url": "https://sites.uwm.edu/reu/about/",
-      "last_verified": "2026-12-02",
+      "status": "Open — separate priority deadlines by cohort",
+      "url": "https://sites.uwm.edu/reu/apply/",
+      "last_verified": "2026-12-09",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "eligibility": ""
+      "eligibility": "Separate early-career (first- and second-year students at two- or four-year colleges) and later-career undergraduate cohorts; consult the official application for track requirements.",
+      "recruitment_state": "open",
+      "deadline_type": "priority"
     },
     {
       "id": "msk-gems",
@@ -526,7 +546,8 @@
       "eligibility": "Current master's student in biostatistics, statistics, or a related field",
       "status": "Open",
       "url": "https://www.mskcc.org/departments/epidemiology-biostatistics/educational-opportunities/gems",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "duke-hiv-quant-internship",
@@ -557,7 +578,8 @@
       "eligibility": "Graduate student in a quantitative discipline; must be authorized to work in the U.S. and work in North Carolina",
       "status": "Open",
       "url": "https://cfar.duke.edu/cores/quantitative-sciences-core/r25/internships",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "stanford-qsu-biostat-intern",
@@ -577,16 +599,17 @@
         "Data Analysis"
       ],
       "deadline": "",
-      "deadline_note": "Contact QSU for current timing",
+      "deadline_note": "Contact QSU to confirm current availability",
       "program_dates": "Timing arranged with program",
       "stipend": "See official program page",
       "housing": "",
       "travel": "",
       "citizenship": "",
       "eligibility": "Current master's student in biostatistics, statistics, or a related field",
-      "status": "Contact program",
+      "status": "Contact program — no public 2027 application window confirmed",
       "url": "https://med.stanford.edu/qsu/training-education/internship-opportunity.html",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "contact"
     },
     {
       "id": "stjude-biostat-ds-grad",
@@ -608,7 +631,7 @@
         "AI/ML"
       ],
       "deadline": "2026-12-18",
-      "deadline_note": "Strongly recommended for full consideration; applications after Jan 4 are unlikely to be reviewed",
+      "deadline_note": "Apply before Dec 18 for full consideration; submissions after Jan 4 are unlikely to be reviewed",
       "program_dates": "May 24–Jul 30, 2027",
       "stipend": "See official program page",
       "housing": "",
@@ -617,7 +640,9 @@
       "eligibility": "Graduate students; applicants are responsible for appropriate work authorization",
       "status": "Open / rolling review",
       "url": "https://www.stjude.org/education-training/professional-development/internships/biostatistics.html",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open",
+      "deadline_type": "priority"
     },
     {
       "id": "jefferson-biostat-grad",
@@ -626,6 +651,7 @@
       "location": "Philadelphia, PA",
       "audience": "Graduate",
       "degree_levels": [
+        "Undergraduate",
         "Master's",
         "Doctoral"
       ],
@@ -644,10 +670,11 @@
       "housing": "",
       "travel": "",
       "citizenship": "",
-      "eligibility": "Graduate students or recent graduates in quantitative fields; undergraduate applicants are also eligible",
+      "eligibility": "Current undergraduates, graduate students, and recent graduates with relevant quantitative preparation. See official program-specific eligibility.",
       "status": "Open",
       "url": "https://www.jefferson.edu/academics/colleges-schools-institutes/skmc/departments/pharmacology/biostatistics/educational.html",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "columbia-cbs-sri-grad",
@@ -656,6 +683,7 @@
       "location": "New York, NY",
       "audience": "Graduate",
       "degree_levels": [
+        "Undergraduate",
         "Master's"
       ],
       "access": "External applicants",
@@ -668,16 +696,18 @@
         "Business Research"
       ],
       "deadline": "2026-12-31",
-      "deadline_note": "Recommended by Dec 31; rolling review until positions fill",
+      "deadline_note": "Apply by Dec 31 for full consideration; rolling until filled",
       "program_dates": "Jun 1–Jul 30, 2027",
-      "stipend": "Paid, full-time internship",
+      "stipend": "$23.50/hour per official program listing",
       "housing": "",
       "travel": "",
       "citizenship": "",
-      "eligibility": "First-year master's students may apply; must be enrolled in a U.S. degree program during the internship",
+      "eligibility": "Generally for undergraduate sophomores, juniors and first-year master's students; exceptional applicants from other classes considered case by case. See official enrollment and international eligibility guidance.",
       "status": "Open / rolling review",
       "url": "https://academics.business.columbia.edu/research-opportunities/summer-research-internship",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open",
+      "deadline_type": "priority"
     },
     {
       "id": "nci-dceg-summer-grad",
@@ -707,7 +737,8 @@
       "eligibility": "Master's-level and graduate students; NIH SIP citizenship/permanent-residency rules apply",
       "status": "Open",
       "url": "https://dceg.cancer.gov/fellowship-training/summer-internships",
-      "last_verified": "2026-12-04"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "uchicago-dsi-summer-lab",
@@ -737,7 +768,8 @@
       "eligibility": "Must be enrolled in college in Fall 2027; graduating college seniors are not eligible. No prior research experience required.",
       "status": "Open",
       "url": "https://datascience.uchicago.edu/education/summerlab/program-details/",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "cincinnati-childrens-surf",
@@ -764,7 +796,8 @@
       "eligibility": "Enrolled as an undergraduate in Fall 2027; GPA ≥ 3.0. List up to three faculty of interest on the application; follow the 2027 no-contact rule before and during the initial selection.",
       "status": "Open",
       "url": "https://www.cincinnatichildrens.org/education/research/surf/program",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "seattle-childrens-summer-scholars",
@@ -791,7 +824,8 @@
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "upmc-childrens-pittsburgh-srip",
@@ -818,7 +852,8 @@
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "chop-injury-science-reu",
@@ -839,14 +874,16 @@
       "travel": "",
       "citizenship": "U.S. citizen or permanent resident",
       "eligibility": "Minimum GPA 3.0; at least one year of college by Jun 7, 2027; expected graduation after Aug 13, 2027. Statistics explicitly listed; two recommendation letters.",
-      "status": "Opens Dec 14, 2026",
+      "status": "Scheduled to open Dec 14, 2026",
       "url": "https://injury.research.chop.edu/training-opportunities/research-experiences-undergraduates",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "not_yet_open",
+      "recruitment_opens": "2026-12-14"
     },
     {
       "id": "astrazeneca-statistics-summer-intern",
@@ -870,12 +907,13 @@
       "housing": "",
       "travel": "Relocation assistance may be available for nonlocal candidates",
       "citizenship": "U.S. work authorization required at application",
-      "eligibility": "Current master's or doctoral student in Statistics, Biostatistics or a related field; R proficiency required; onsite three days per week.",
+      "eligibility": "Current master's or doctoral student in Statistics, Biostatistics or related field; expected graduation after August 2027; proficient in R; onsite 3 days/week.",
       "status": "Open",
       "url": "https://careers.astrazeneca.com/job/gaithersburg/statistics-summer-intern/7684/103397341536",
       "audience": "Graduate",
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "pfizer-statistics-summer-internship",
@@ -904,13 +942,14 @@
       "url": "https://pfizerstatistics-internprogram-atriumworks.icims.com/jobs/intro?in_iframe=1",
       "audience": "Graduate",
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "vertex-biostatistics-summer-internship",
       "institution": "Vertex Pharmaceuticals",
       "program": "Summer Internship — Biostatistics (PhD only)",
-      "location": "See official posting",
+      "location": "Boston, MA",
       "degree_levels": [
         "Doctoral"
       ],
@@ -922,17 +961,18 @@
       ],
       "deadline": "2027-01-15",
       "deadline_note": "Rolling review; posting may close early",
-      "program_dates": "Summer 2027",
-      "stipend": "See official posting",
+      "program_dates": "May–Jul 2027",
+      "stipend": "$30–$50/hour",
       "housing": "",
       "travel": "",
-      "citizenship": "See official posting",
+      "citizenship": "U.S. work authorization now and in the future; no sponsorship for this role",
       "eligibility": "PhD-only; current quantitative doctoral student with two or more years of graduate study completed; must resume doctoral studies after the internship.",
       "status": "Open / rolling review",
       "url": "https://vrtx.wd501.myworkdayjobs.com/en-US/Vertex_Careers/job/Summer-2027-Internship--Biostatistics_REQ-30725-1",
       "audience": "Graduate",
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "weill-cornell-biostatistics-summer",
@@ -960,7 +1000,8 @@
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     },
     {
       "id": "yale-big-data-summer-immersion",
@@ -981,14 +1022,16 @@
       "travel": "",
       "citizenship": "NIH-supported slots are for U.S. citizens and permanent residents; limited scholarships for international students",
       "eligibility": "Undergraduates interested in quantitative health research; rising juniors and seniors prioritized. Graduating seniors may apply.",
-      "status": "Opens Dec 15, 2026",
+      "status": "Scheduled to open Dec 15, 2026",
       "url": "https://www.bdsy.org/2027",
       "audience": "Undergraduate",
       "degree_levels": [
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "not_yet_open",
+      "recruitment_opens": "2026-12-15"
     },
     {
       "id": "kennedy-krieger-mchc-rise-up",
@@ -1015,7 +1058,8 @@
         "Undergraduate"
       ],
       "access": "External applicants",
-      "last_verified": "2026-12-08"
+      "last_verified": "2026-12-09",
+      "recruitment_state": "open"
     }
   ]
 }

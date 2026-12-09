@@ -7,9 +7,13 @@ const fmtDate=s=>{
   return new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"}).format(new Date(y,m-1,d));
 };
 const deadlineBadge=p=>{
+  if(p.recruitment_state==="not_offered") return "Not offered in 2027";
+  if(p.recruitment_state==="contact") return "Contact program";
+  if(p.recruitment_state==="not_yet_open") return p.recruitment_opens ? "Scheduled: "+fmtDate(p.recruitment_opens) : "Not yet open";
   if(!p.deadline) return "TBA / rolling";
   const [y,m,d]=p.deadline.split("-").map(Number);
   const days=Math.ceil((new Date(y,m-1,d,23,59,59)-new Date())/86400000);
+  if(p.deadline_type==="priority") return days<0 ? "Priority date passed" : "Priority: "+fmtDate(p.deadline);
   if(days<0) return "Deadline passed";
   if(days===0) return "Due today";
   return days+" days left";
@@ -51,7 +55,7 @@ function render(){
   let rows=state.programs.filter(p=>{
     const hay=clean([p.institution,p.program,p.location,p.audience,p.access,...(p.degree_levels||[]),...(p.areas||[])].join(" "));
     const q=!state.query||hay.includes(clean(state.query));
-    const u=!state.audience||p.audience===state.audience;
+    const u=!state.audience||p.audience===state.audience||(state.audience==="Undergraduate"&&(p.degree_levels||[]).includes("Undergraduate"));
     const a=!state.area||(p.areas||[]).includes(state.area);
     const d=!state.deadline||(state.deadline==="dated"?!!p.deadline:!p.deadline);
     return q&&u&&a&&d;
@@ -66,7 +70,7 @@ function render(){
   $("#empty").hidden=rows.length>0;
   $("#program-count").textContent=rows.length+" of "+state.programs.length+" programs";
 }
-fetch("./data/programs.json?v=20261204-2",{cache:"no-store"})
+fetch("./data/programs.json?v=20261209-1",{cache:"no-store"})
   .then(r=>{if(!r.ok) throw new Error("Could not load program data"); return r.json()})
   .then(data=>{
     state.programs=data.programs||[];
